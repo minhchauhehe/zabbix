@@ -1,0 +1,142 @@
+{
+  "jsonrpc": "2.0",
+  "method": "dashboard.create",
+  "params": {
+    "name": "Server Monitoring Dashboard",
+    "auto_start": "1",
+    "display_period": "30",
+    "pages": [
+      {
+        "name": "Main",
+        "widgets": [
+
+          {
+            "type": "gauge",
+            "name": "CPU Usage (%)",
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 5,
+            "fields": [
+              {
+                "type": 4,
+                "name": "itemid.0",
+                "value": "42269"
+              },
+              {
+                "type": 1,
+                "name": "min",
+                "value": "0"
+              },
+              {
+                "type": 1,
+                "name": "max",
+                "value": "100"
+              },
+              {
+                "type": 1,
+                "name": "description",
+                "value": "CPU Usage"
+              }
+            ]
+          },
+
+          {
+            "type": "gauge",
+            "name": "RAM Usage (%)",
+            "x": 12,
+            "y": 0,
+            "width": 12,
+            "height": 5,
+            "fields": [
+              {
+                "type": 4,
+                "name": "itemid.0",
+                "value": "42270"
+              },
+              {
+                "type": 1,
+                "name": "min",
+                "value": "0"
+              },
+              {
+                "type": 1,
+                "name": "max",
+                "value": "100"
+              },
+              {
+                "type": 1,
+                "name": "description",
+                "value": "RAM Usage"
+              }
+            ]
+          },
+
+          {
+            "type": "svggraph",
+            "name": "Network Traffic",
+            "x": 0,
+            "y": 5,
+            "width": 24,
+            "height": 6,
+            "fields": [
+              {
+                "type": 1,
+                "name": "ds.0.hosts.0",
+                "value": "Zabbix server"
+              },
+              {
+                "type": 1,
+                "name": "ds.0.items.0",
+                "value": "Interface eth0: Bits sent"
+              },
+              {
+                "type": 1,
+                "name": "ds.1.hosts.0",
+                "value": "Zabbix server"
+              },
+              {
+                "type": 1,
+                "name": "ds.1.items.0",
+                "value": "Interface eth0: Bits received"
+              }
+            ]
+          },
+
+          {
+            "type": "piechart",
+            "name": "Disk Usage",
+            "x": 24,
+            "y": 5,
+            "width": 24,
+            "height": 6,
+            "fields": [
+              {
+                "type": 1,
+                "name": "ds.0.hosts.0",
+                "value": "Zabbix server"
+              },
+              {
+                "type": 1,
+                "name": "ds.0.items.0",
+                "value": "Free disk space on /"
+              },
+              {
+                "type": 1,
+                "name": "ds.1.hosts.0",
+                "value": "Zabbix server"
+              },
+              {
+                "type": 1,
+                "name": "ds.1.items.0",
+                "value": "Used disk space on /"
+              }
+            ]
+          }
+
+        ]
+      }
+    ]
+  },
+  "id": 1
+}
